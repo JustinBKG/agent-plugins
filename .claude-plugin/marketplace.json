@@ -1,0 +1,9 @@
+{
+  "name": "bonkoungou",
+  "owner": {
+    "name": "Bonkoungou Tech",
+    "url": "https://bonkoungoutech.com"
+  },
+  "description": "Bonkoungou's plugins for bcode, Claude Code and other agents: skills, agents, commands and connectors.",
+  "plugins": []
+}
