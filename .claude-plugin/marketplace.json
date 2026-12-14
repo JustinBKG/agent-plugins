@@ -12,10 +12,10 @@
         "source": "git-subdir",
         "url": "https://github.com/JustinBKG/mt5-autopilot.git",
         "path": "plugins/mt5",
-        "ref": "mt5--v0.5.4"
+        "ref": "mt5--v0.5.5"
       },
       "description": "Read your MetaTrader 5 account, positions, prices and history and trade it within limits you set: each trade confirmed, or unattended by your written strategy if you turn that on. Runs on your own computer (MT5 under Wine on Ubuntu): terminal only.",
-      "version": "0.5.4",
+      "version": "0.5.5",
       "category": "trading",
       "tags": [
         "mt5",
